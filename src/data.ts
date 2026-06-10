@@ -1,16 +1,24 @@
 import { WineItem } from './types';
+import logoImg from './assets/images/regenerated_image_1781067375392.png';
+import cellarBgImg from './assets/images/luxury_wine_cellar_1781064879290.png';
+import redWineImg from './assets/images/red_wine_bottle_1781064889545.png';
+import whiteWineImg from './assets/images/white_wine_bottle_1781064900168.png';
+import roseWineImg from './assets/images/rose_wine_bottle_1781064917969.png';
+import sparklingWineImg from './assets/images/sparkling_wine_bottle_1781064931480.png';
+import dessertWineImg from './assets/images/regenerated_image_1781066655980.png';
+import fortifiedWineImg from './assets/images/fortified_wine_bottle_1781064953683.png';
 
 export const BRAND_NAME = 'EAGLE STACK';
 
 export const IMAGES = {
-  logo: '/src/assets/images/regenerated_image_1781067375392.png',
-  cellarBg: '/src/assets/images/luxury_wine_cellar_1781064879290.png',
-  redWine: '/src/assets/images/red_wine_bottle_1781064889545.png',
-  whiteWine: '/src/assets/images/white_wine_bottle_1781064900168.png',
-  roseWine: '/src/assets/images/rose_wine_bottle_1781064917969.png',
-  sparklingWine: '/src/assets/images/sparkling_wine_bottle_1781064931480.png',
-  dessertWine: '/src/assets/images/regenerated_image_1781066655980.png',
-  fortifiedWine: '/src/assets/images/fortified_wine_bottle_1781064953683.png',
+  logo: logoImg,
+  cellarBg: cellarBgImg,
+  redWine: redWineImg,
+  whiteWine: whiteWineImg,
+  roseWine: roseWineImg,
+  sparklingWine: sparklingWineImg,
+  dessertWine: dessertWineImg,
+  fortifiedWine: fortifiedWineImg,
 };
 
 export const WINE_ITEMS: WineItem[] = [
